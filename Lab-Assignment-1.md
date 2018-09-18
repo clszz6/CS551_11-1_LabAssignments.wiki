@@ -12,13 +12,23 @@
 We created a website for our team to get to know us just a little bit better. Some of the technologies that we used are angular.js, bootstrap, oauth.
 The login page is a simple page where you can login via oauth or create a gmail account to be able to login.
 
-![login](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%2011.24.34%20PM.png)
+![login](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/new%20screenshots/Screen%20Shot%202018-09-18%20at%2012.24.18%20AM.png)
 
 The login uses Oauth and saves the users credential in local storage via html5 and removes instance when signing off.
 ![oauth](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%2011.28.27%20PM.png)
 
 Once the user is logged in, they can use the navigation bar at the top of the page to navigate to the about page, contact page, or logout which will sign them out via oauth and redirect the user back to the login page. 
-![navbar](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%2011.40.31%20PM.png)
+![navbar](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/screenshots/HomeWithResult.JPG)
+
+On the home page the user will be able to search a word and get a small description of what the word they searched for is, all while looking at an aesthetically pleasing background.
+
+![home](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/screenshots/Home.JPG)
+
+Once navigated to the about page, you will see a short description of what this project is about. 
+![about](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/screenshots/About.JPG)
+
+Once naviaged to the contact page, you will see where to contact either teammates and then our github link.
+![contact](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/screenshots/Contact.JPG)
 
 # 2) Created the necessary folders in CS5551_11-1_LabAssignments
 All members of the LabAssignment team 11-1 were added as contributors and contributions can be shown in the contributions chart
@@ -41,6 +51,8 @@ Below are the increments for this project.
 Finish home page, About page, Contact page, integrated webservices, aesthetic design.
 ### Christian 
 Login page, oauth, logout, navbar, intial home page creation, creatly diagram, page routing.
+
+![contribution](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/new%20screenshots/Screen%20Shot%202018-09-18%20at%2012.26.22%20AM.png)
 
 # 5) Creatly Diagram for Bank ATM
 ![creately chart](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%2010.30.02%20PM.png)
