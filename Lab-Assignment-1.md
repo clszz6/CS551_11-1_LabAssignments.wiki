@@ -7,7 +7,7 @@
 ### Team 11-1
 
 # 1) 
-We created a website for our team to get to know us just a little bit better. Some of the technologies that we used are angular.js, bootsrap, oauth, << enter webservices >>.
+We created a website for our team to get to know us just a little bit better. Some of the technologies that we used are angular.js, bootstrap, oauth.
 The login page is a simple page where you can login via oauth or create a gmail account to be able to login.
 
 ![login](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%2011.24.34%20PM.png)
@@ -15,19 +15,20 @@ The login page is a simple page where you can login via oauth or create a gmail 
 The login uses Oauth and saves the users credential in local storage via html5 and removes instance when signing off.
 ![oauth](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%2011.28.27%20PM.png)
 
-Once the user is logged in, you can either navigate to the about page, contact page, or logout which will sign them out via oauth and redirect the user back to the login page. 
-
+Once the user is logged in, they can use the navigation bar at the top of the page to navigate to the about page, contact page, or logout which will sign them out via oauth and redirect the user back to the login page. 
+![navbar](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%2011.40.31%20PM.png)
 
 # 2)
 # 3)
 
-### Increment 1
+## Increment 1
 ![login](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%208.26.55%20PM.png)
+![routing](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%208.27.40%20PM.png)
 
-### Increment 2
+## Increment 2
 ![oauth](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%208.23.15%20PM.png)
 
-### Increment 3
+## Increment 3
 ![creately](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%2011.15.12%20PM.png)
 
 # 4) Contribution
