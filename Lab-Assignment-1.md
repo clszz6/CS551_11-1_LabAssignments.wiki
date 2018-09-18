@@ -7,6 +7,8 @@
 ### Team 11-1
 
 # 1) 
+## YouTube link to video recording: [Lab1 Video](https://www.youtube.com/watch?v=BUWNIVx7IXs&feature=youtu.be)
+
 We created a website for our team to get to know us just a little bit better. Some of the technologies that we used are angular.js, bootstrap, oauth.
 The login page is a simple page where you can login via oauth or create a gmail account to be able to login.
 
