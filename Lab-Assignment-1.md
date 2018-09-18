@@ -42,9 +42,13 @@ Below are the increments for this project.
 
 ## Increment 2
 ![oauth](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%208.23.15%20PM.png)
+![web](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/new%20screenshots/Screen%20Shot%202018-09-18%20at%2012.25.10%20AM.png)
+![finish home](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/new%20screenshots/Screen%20Shot%202018-09-18%20at%2012.25.29%20AM.png)
 
 ## Increment 3
 ![creately](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%2011.15.12%20PM.png)
+![contact page](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/new%20screenshots/Screen%20Shot%202018-09-18%20at%2012.25.16%20AM.png)
+![about](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/new%20screenshots/Screen%20Shot%202018-09-18%20at%2012.25.23%20AM.png)
 
 # 4) Contribution
 ### Merwan: 
