@@ -18,8 +18,11 @@ The login uses Oauth and saves the users credential in local storage via html5 a
 Once the user is logged in, they can use the navigation bar at the top of the page to navigate to the about page, contact page, or logout which will sign them out via oauth and redirect the user back to the login page. 
 ![navbar](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%2011.40.31%20PM.png)
 
-# 2)
-# 3)
+# 2) Created the necessary folders in CS5551_11-1_LabAssignments
+All members of the LabAssignment team 11-1 were added as contributors and contributions can be shown in the contributions chart
+
+# 3) Created 8 Milestones/ 9 Issues
+Below are the increments for this project.
 
 ## Increment 1
 ![login](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment1/Documentation/Screen%20Shot%202018-09-17%20at%208.26.55%20PM.png)
