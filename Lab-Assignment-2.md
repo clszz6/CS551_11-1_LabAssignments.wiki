@@ -52,8 +52,8 @@ The unit tests that are used here are jasmine unit tests that are testing the fu
 
 The function
 
-![function](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment2/documentation/Screen%20Shot%202018-10-13%20at%2010.35.21%20PM.png)
+![function](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment2/documentation/part2/Screen%20Shot%202018-10-13%20at%2010.35.21%20PM.png)
 
 The unit tests for the function
 
-![Unit tests](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment2/documentation/Screen%20Shot%202018-10-13%20at%2010.28.15%20PM.png)
+![Unit tests](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment2/documentation/part2/Screen%20Shot%202018-10-13%20at%2010.28.15%20PM.png)
