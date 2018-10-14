@@ -10,7 +10,16 @@
 
 
 ##  Part 1
+### About
+Part 1 is an android app where users can sign up and login to, using firebase cloud storage for email and password.
 
+![](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment2/documentation/part1/Screenshot_20181014-051505.png)
+
+The application give the user the ability to record voice segments through the device Mic, saves the recorded voice to a file, then the user can hit the play button for playback
+
+![](https://github.com/clszz6/CS551_11-1_LabAssignments/blob/master/LabAssignment2/documentation/part1/Screenshot_20181014-054259.png)
+
+The application sends the file to IBM watson api to convert the voice to text and display it in the screen.We got a positive response from Watson, However we face to technical difficulties, the supported android audio format are not 100% compatible with the audio format accepted by IBM Watson, the second was the ability to have the MIC used by 2 applications at the same time (The app and the screen recorder for the Video) 
 
 ## Part 2
 
