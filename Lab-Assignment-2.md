@@ -1,12 +1,12 @@
 # Lab Assignment 2
 
-Team: 11-1
+### Team: 11-1
 
 
-Member: Merwan Abdelmajeed 1
+### Member: Merwan Abdelmajeed 1
 
 
-Member: Christian Skinner 47
+### Member: Christian Skinner 47
 
 
 ##  Part 1
